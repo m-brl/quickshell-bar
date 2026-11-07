@@ -1,0 +1,11 @@
+ClockService 1.0 ClockService.qml
+BatteryService 1.0 BatteryService.qml
+EmailService 1.0 EmailService.qml
+AudioService 1.0 AudioService.qml
+ClipboardService 1.0 ClipboardService.qml
+WeatherService 1.0 WeatherService.qml
+NetworkService 1.0 NetworkService.qml
+BluetoothService 1.0 BluetoothService.qml
+PlayerService 1.0 PlayerService.qml
+WorkspaceService 1.0 WorkspaceService.qml
+SessionService 1.0 SessionService.qml
