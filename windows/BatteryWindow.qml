@@ -268,7 +268,7 @@ PopupWindow {
 
                                 Text {
                                     anchors.horizontalCenter: parent.horizontalCenter
-                                    font.family: "JetBrainsMono Nerd Font"
+                                    font.family: Theme.fontFamily
                                     font.bold: true
                                     font.pixelSize: 20
                                     color: Theme.text
@@ -277,7 +277,7 @@ PopupWindow {
 
                                 Text {
                                     anchors.horizontalCenter: parent.horizontalCenter
-                                    font.family: "JetBrainsMono Nerd Font"
+                                    font.family: Theme.fontFamily
                                     font.pixelSize: 14
                                     color: Theme.text
                                     text: modelData.label
@@ -346,7 +346,7 @@ PopupWindow {
 
                             Text {
                                 anchors.centerIn: parent
-                                font.family: "JetBrainsMono Nerd Font"
+                                font.family: Theme.fontFamily
                                 font.bold: true
                                 font.pixelSize: 14
                                 color: Theme.text

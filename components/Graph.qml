@@ -62,7 +62,7 @@ Item {
 
         if (true) {
             ctx.fillStyle = Theme.base3
-            ctx.font = "9px sans-serif"
+            ctx.font = `9px "${Theme.fontFamily}"`
             ctx.textBaseline = "bottom"
             for (let v = root.gridStep; v < root.ceiling; v += root.gridStep)
             ctx.fillText(v + " W", 2, height - v / root.ceiling * height - 1)
@@ -94,7 +94,7 @@ Item {
             // Contour
             ctx.beginPath()
             root.tracePath(ctx, pts, step, y)
-            ctx.strokeStyle = "#00ff14"
+            ctx.strokeStyle = Qt.lighter(Theme.green, 1.3)
             ctx.lineWidth = 1.5
             ctx.lineJoin = "round"
             ctx.stroke()

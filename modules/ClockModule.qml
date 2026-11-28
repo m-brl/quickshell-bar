@@ -36,7 +36,7 @@ Item {
                         anchors.top: parent.top
 
                         font.pixelSize: 18
-                        font.family: "JetBrainsMono Nerd Font"
+                        font.family: Theme.fontFamily
                         font.bold: true
 
                         color: Theme.primary2
@@ -56,7 +56,7 @@ Item {
 
                         color: Theme.text
                         font.pixelSize: 14
-                        font.family: "JetBrainsMono Nerd Font"
+                        font.family: Theme.fontFamily
                         text: clockService.dayOfWeek + ", " + 
                             clockService.monthName + " " + clockService.day
                     }
@@ -81,7 +81,7 @@ Item {
                     color: Theme.primary
                     font.pixelSize: 18
                     font.bold: true
-                    font.family: "JetBrainsMono Nerd Font"
+                    font.family: Theme.fontFamily
 
                     text: root.weatherService.temperature
                 }

@@ -38,7 +38,7 @@ Item {
                 Text {
                     anchors.centerIn: parent
 
-                    font.family: "JetBrainsMono Nerd Font"
+                    font.family: Theme.fontFamily
                     font.pixelSize: 14
                     font.bold: true
 

@@ -38,13 +38,13 @@ Item {
             Rectangle {
                 Layout.preferredWidth: 40
                 Layout.fillHeight: true
-                color: Macchiato.base
+                color: Theme.base0
                 Text {
                     anchors.centerIn: parent
                     font.pixelSize: 14
-                    font.family: "JetBrainsMono Nerd Font"
+                    font.family: Theme.fontFamily
                     text: sysTray.device ?
-                        `<font color="${Macchiato.rosewater}">${sysTray.getDeviceIcon(sysTray.device)}</font>` : "No Device"
+                        `<font color="${Theme.text}">${sysTray.getDeviceIcon(sysTray.device)}</font>` : "No Device"
                 }
             }
         }

@@ -24,7 +24,7 @@ Rectangle {
 
         color: Theme.text
         font.pixelSize: 14
-        font.family: "JetBrainsMono Nerd Font"
+        font.family: Theme.fontFamily
 
         text: root.value
     }

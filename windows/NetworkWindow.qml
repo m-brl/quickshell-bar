@@ -42,12 +42,12 @@ PanelWindow {
                     Rectangle {
                         Layout.fillWidth: true
                         Layout.preferredHeight: 40
-                        color: "red"
+                        color: Theme.base2
                         Text {
                             anchors.centerIn: parent
 
                             font.pixelSize: 20
-                            font.family: "JetBrainsMono Nerd Font"
+                            font.family: Theme.fontFamily
                             font.bold: true
 
                             color: Theme.text
@@ -62,13 +62,13 @@ PanelWindow {
                         delegate: Rectangle {
                             width: parent.width
                             height: 40
-                            color: "blue"
+                            color: Theme.base1
                             Text {
                                 anchors.centerIn: parent
 
                                 font.pixelSize: 18
                                 text: ">" + modelData.name
-                                color: "white"
+                                color: Theme.text
                             }
                         }
                     }

@@ -62,7 +62,7 @@ Item {
                             text: root.playerService.available ? Utils.sliceText(root.playerService.title, 7) + " - " +
                                 Utils.sliceText(root.playerService.artists, 5) : "No Player"
 
-                            color: "#88c0d0"
+                            color: Theme.primary2
                             font.pixelSize: 14
                             font.bold: true
                             font.family: Theme.fontFamily
@@ -113,9 +113,9 @@ Item {
                     Text {
                         anchors.centerIn: parent
                         text: "\udb81\udcae"
-                        color: root.playerService.canGoPrevious ? Theme.text : "grey"
+                        color: root.playerService.canGoPrevious ? Theme.text : Theme.base3
                         font.pixelSize: 18
-                        font.family: "JetBrainsMono Nerd Font"
+                        font.family: Theme.fontFamily
                     }
                     MouseArea {
                         id: clickArea0
@@ -136,9 +136,9 @@ Item {
                     Text {
                         anchors.centerIn: parent
                         text: root.playerService.isPlaying ? "\udb80\udfe4" : "\udb81\udc0a"
-                        color: root.playerService.canTogglePlaying ? Theme.text : "grey"
+                        color: root.playerService.canTogglePlaying ? Theme.text : Theme.base3
                         font.pixelSize: 18
-                        font.family: "JetBrainsMono Nerd Font"
+                        font.family: Theme.fontFamily
                     }
                     MouseArea {
                         id: clickArea2
@@ -161,9 +161,9 @@ Item {
                     Text {
                         anchors.centerIn: parent
                         text: "\udb81\udcad"
-                        color: root.playerService.canGoNext ? Theme.text : "grey"
+                        color: root.playerService.canGoNext ? Theme.text : Theme.base3
                         font.pixelSize: 18
-                        font.family: "JetBrainsMono Nerd Font"
+                        font.family: Theme.fontFamily
                     }
                     MouseArea {
                         id: clickArea3
