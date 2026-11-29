@@ -41,7 +41,7 @@ Singleton {
     readonly property string fontFamily: "JetBrainsMono Nerd Font"
 
     FileView {
-        path: Quickshell.shellPath("theme.json")
+        path: Config.palettePath
         watchChanges: true
         onFileChanged: reload()
 
